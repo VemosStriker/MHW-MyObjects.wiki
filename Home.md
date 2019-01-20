@@ -1,0 +1,1 @@
+This wiki is for Documentation of MHW .mod3 myObjects mesh parts and what they are used for.
