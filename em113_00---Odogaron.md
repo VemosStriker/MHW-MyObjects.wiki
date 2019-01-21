@@ -1,11 +1,12 @@
---Object Model Numbers [MyObjects._____.f637401c]/n--note: Obj 3 would be "00003" aka MyObject.00003.f637401c
+**Object Model Numbers [MyObjects._____.f637401c]**
+note: Obj 3 would be "00003" aka MyObject.00003.f637401c
 
-Base body
+**Base body**
 0 Tongue
 1 Teeth --not including fangs
 2 Main Body
 
-Odo Feet
+**Odo Feet**
 Odo has 4 sets of claws on the front feet visually.
 Model wise it is 2 sets of claw couplings. 
 I will be using the visual grouping rather than object grouping for the claws.
@@ -20,8 +21,8 @@ Rear Feet(9-14)
 9 Outer 4th Set Claws --left most and right most of 4th set
 10-13 Rest of 2/4th Set Claws --from inner most claw to outside claw
 14 Rear Feet --Including the 1/3rd sets
--------------------------------------------------------------------------------
-Part Break Objects
+
+**Part Break Objects**
 
 Breakable/Severable Parts (Removed after break)
 15 Tail --Tail Severable part
@@ -34,7 +35,7 @@ Breakable/Severable Parts (Removed after break)
 22 Rear Claws Break 1 --Seems to be a midway breaking point before actual part break
 23 Rear Claws Break 2 --Break on part break
 
-Broken parts (Kept after break)
+**Broken parts (Kept after break)**
 Will refer to Object Break with (->#) format 
 24 Tail patch (->15)
 25 Broken Teeth/Fangs (->16)
@@ -45,11 +46,11 @@ Will refer to Object Break with (->#) format
 30 Front Broken Claws 2 (->20)
 31 Rear Broken Claws 1 (->21,22)
 32 Rear Broken Claws 2 (->23)
--------------------------------------------------------------------------------
-Eyes are all by themselves.
+
+**Eyes** are all by themselves.
 139 Eyes
--------------------------------------------------------------------------------
-Damaged states
+
+**Damaged states**
 These appear to be duplicate objects for the damage/part break mapping textures
 damage textures are a %-transparent (at least when mapped onto a default cube)
 142 Tail patch (->24) --Meat texture mapped here
