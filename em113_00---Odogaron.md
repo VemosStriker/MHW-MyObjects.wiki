@@ -28,7 +28,7 @@ Rear Feet(9-14)
 Breakable/Severable Parts (Removed after break)  
 15 Tail --Tail Severable part  
 16 Teeth/Fangs Chip --Head Breakable? Seems to be the first part break for head.  
-17 Neck Chip --Back Breakable? Seems to be a second part break for head.  
+17 Neck Chip --Seems to be a second part break for head.  
 18 Tail Break   
 19 Front Claws Break 1 --Seems to be a midway breaking point before actual part break  
 20 Front Claws Break 2 --Breaks on part break  
