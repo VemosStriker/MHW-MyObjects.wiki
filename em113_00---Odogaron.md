@@ -1,3 +1,5 @@
+DISCLAIMER: I know nothing about github wiki's....
+***
 **Object Model Numbers [MyObjects._____.f637401c]**  
 note: Obj 3 would be "00003" aka MyObject.00003.f637401c
 ***
@@ -33,9 +35,8 @@ Breakable/Severable Parts (Removed after break)
 21 Rear Claws Break .5? --For some reason Object 22 has a copy of 21 within it and they have the same visability condition. So honestly I don't see 21's purpose  
 22 Rear Claws Break 1 --Seems to be a midway breaking point before actual part break  
 23 Rear Claws Break 2 --Break on part break  
-
-**Broken parts (Kept after break)**  
-***  
+***
+**Broken parts (Kept after break)**   
 Will refer to Object Break with (->#) format   
 24 Tail patch (->15)  
 25 Broken Teeth/Fangs (->16)  
@@ -46,10 +47,10 @@ Will refer to Object Break with (->#) format
 30 Front Broken Claws 2 (->20)  
 31 Rear Broken Claws 1 (->21,22)  
 32 Rear Broken Claws 2 (->23)  
- 
+***
 **Eyes** are all by themselves.  
 139 Eyes  
-
+***
 **Damaged states**  
 These appear to be duplicate objects for the damage/part break mapping textures  
 damage textures are a %-transparent (at least when mapped onto a default cube)  
