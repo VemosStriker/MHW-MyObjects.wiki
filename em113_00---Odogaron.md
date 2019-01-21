@@ -1,16 +1,15 @@
---Object Model Numbers [MyObjects._____.f637401c] 
---note: Obj 3 would be "00003" aka MyObject.00003.f637401c
--------------------------------------------------------------------------------
---Base body
+--Object Model Numbers [MyObjects._____.f637401c]/n--note: Obj 3 would be "00003" aka MyObject.00003.f637401c
+
+Base body
 0 Tongue
 1 Teeth --not including fangs
 2 Main Body
--------------------------------------------------------------------------------
---Odo Feet
---Odo has 4 sets of claws on the front feet visually.
---Model wise it is 2 sets of claw couplings. 
---I will be using the visual grouping rather than object grouping for the claws.
---Sets will be listed as 1(closest to foot pads)-4(being the closest to leg)
+
+Odo Feet
+Odo has 4 sets of claws on the front feet visually.
+Model wise it is 2 sets of claw couplings. 
+I will be using the visual grouping rather than object grouping for the claws.
+Sets will be listed as 1(closest to foot pads)-4(being the closest to leg)
 
 Front Feet (3-8)
 3 Outer 4th Set Claws --left most and right most of 4th set
