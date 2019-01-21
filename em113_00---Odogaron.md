@@ -12,19 +12,19 @@
 --I will be using the visual grouping rather than object grouping for the claws.
 --Sets will be listed as 1(closest to foot pads)-4(being the closest to leg)
 
---Front Feet (3-8)
+Front Feet (3-8)
 3 Outer 4th Set Claws --left most and right most of 4th set
 4-7 Rest of 2/4th Set Claws --from inner most claw to outside claw
 8 Front Feet --Including the 1/3rd sets
 
---Rear Feet(9-14)
+Rear Feet(9-14)
 9 Outer 4th Set Claws --left most and right most of 4th set
 10-13 Rest of 2/4th Set Claws --from inner most claw to outside claw
 14 Rear Feet --Including the 1/3rd sets
 -------------------------------------------------------------------------------
---Part Break Objects
+Part Break Objects
 
---Breakable/Severable Parts (Removed after break)
+Breakable/Severable Parts (Removed after break)
 15 Tail --Tail Severable part
 16 Teeth/Fangs Chip --Head Breakable? Seems to be the first part break for head.
 17 Neck Chip --Back Breakable? Seems to be a second part break for head.
@@ -35,8 +35,8 @@
 22 Rear Claws Break 1 --Seems to be a midway breaking point before actual part break
 23 Rear Claws Break 2 --Break on part break
 
---Broken parts (Kept after break)
---Will refer to Object Break with (->#) format 
+Broken parts (Kept after break)
+Will refer to Object Break with (->#) format 
 24 Tail patch (->15)
 25 Broken Teeth/Fangs (->16)
 26 Broken Neck (->17)
@@ -47,12 +47,12 @@
 31 Rear Broken Claws 1 (->21,22)
 32 Rear Broken Claws 2 (->23)
 -------------------------------------------------------------------------------
---Eyes are all by themselves.
+Eyes are all by themselves.
 139 Eyes
 -------------------------------------------------------------------------------
---Damaged states
---These appear to be duplicate objects for the damage/part break mapping textures
---damage textures are a %-transparent (at least when mapped onto a default cube)
+Damaged states
+These appear to be duplicate objects for the damage/part break mapping textures
+damage textures are a %-transparent (at least when mapped onto a default cube)
 142 Tail patch (->24) --Meat texture mapped here
 143 Snout/Upper Head (->2)
 144 Teeth (->25)
