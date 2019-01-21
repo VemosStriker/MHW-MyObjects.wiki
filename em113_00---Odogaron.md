@@ -1,5 +1,5 @@
 --Object Model Numbers [MyObjects._____.f637401c] 
---note: Obj #3 would be "00003" aka MyObject.00003.f637401c
+--note: Obj 3 would be "00003" aka MyObject.00003.f637401c
 -------------------------------------------------------------------------------
 --Base body
 0 Tongue
